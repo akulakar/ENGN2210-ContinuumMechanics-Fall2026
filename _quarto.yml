@@ -81,6 +81,9 @@ website:
         - section: "HW5"
           contents:
             - homework/HW5/Problems.qmd
+        - section: "HW6"
+          contents:
+            - homework/HW6/Problems.qmd
         
       - section: "Midterm"
         contents:

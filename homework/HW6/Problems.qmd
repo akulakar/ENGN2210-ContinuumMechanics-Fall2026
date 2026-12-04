@@ -1,0 +1,62 @@
+---
+title: HW6 Problems
+description: Total points 100
+---
+
+<!-- 
+## Notation {-}
+ -->
+
+## Problem 1 (20 pts) {-}
+
+**Conservation laws**
+
+Consider a body $B$ that undergoes a motion $\bsf{x}[\cdot, \cdot] : B \times \mbb{T} \to B_{\tau}$ while subject to a body force per unit mass $\bsf{b}$ on $B_{\tau}$ and external tractions $\bsf{t}$ on $\partial B_{\tau}$. In __concise steps__, write the derivation for the **spatial integral forms** of
+
+1. (10 pts) conservation of mass,
+2. (10 pts) balance of linear momentum.
+
+Use the Reynolds transport theorem and denote the spatial velocity with $\bsf{v}(\bsf{x},\tau)$.
+
+## Problem 2 (20 pts) {-}
+
+**Incompressible continua**
+
+Show that for incompressible continua, the following conditions hold:   
+1. (10 pts) $\det \bsf{F}(\bsf{X}, \tau) = 1$ for all $\bsf{X} \in B$ and $\tau \geq 0$.   
+2. (10 pts) $(\nabla^{\sf{x}} \cdot \bsf{v})(\bsf{x}, \tau) = 0$ for all $\bsf{x} \in B_\tau$ and $\tau \geq 0$ (the divergence is with respect to spatial coordinates)
+
+## Problem 3 (30 pts) {-}
+
+**Incompressible Navier-Stokes (NS) equations**
+
+The Navier-Stokes equations describe the motion of viscous fluids. The first equation is the conservation of mass, which for an incompressible fluid reduces to $\nabla^{\sf x} \cdot \bsf{v} = 0$. The second equation is the balance of linear momentum with a specific constitutive law. The constitutive law for the Cauchy stress for an incompressible Newtonian fluid is
+$$
+  \bsf{\sigma} = -p \bsf{I} + 2 \mu \bsf{D} 
+$$
+where $\bsf{D} := \dfrac{1}{2} \pr{\nabla^{\sf{x}} \bsf{v} + (\nabla^{\sf{x}} \bsf{v})^{\sf{T}}}$ is the rate of strain tensor and $p$ is the fluid pressure.
+
+Use this constitutive law for the balance of linear momentum equation.
+
+1. (10 pts) Derive the **local spatial** *conservative form* of NS given by
+  $$
+    \dfrac{\partial(\rho \bsf{v})}{\partial t} + \nabla^{x} \cdot (\rho \bsf{v} \otimes \bsf{v} + p \bsf{I}) = \mu \Delta \bsf{v} + \rho \bsf{b}
+  $$
+  You may use index notation to make it easier to rearrange terms.
+2. (10 pts) Derive the **local spatial** *convective form* of NS. Use the constitutive law in the balance of linear momentum equation and expand the material time derivative. Alternatively, expand the partial derivatives and divergence terms and rearrange. Use mass conservation where necessary.
+3. (10 pts) Derive the **local spatial** form for the Stokes equations (linearized NS). Set the convective term $(\nabla^{x} \bsf{v}) \bsf{v}$ to 0 from the convective form of NS.
+
+## Problem 4 (30 pts) {-}
+
+**Navier's equation for isotropic linear elasticity**
+
+For linear elasticity, the reference and current configurations are treated to be the same (i.e., they are almost indistinguishable).
+The constitutive law for the stress is
+$$
+  \bsf{\sigma} = \lambda \, \mrm{tr}(\bsf{\epsilon}) \bsf{I} + 2 \mu \bsf{\epsilon}
+$$
+where $\bsf{\epsilon}:=\dfrac{1}{2}(\nabla \bsf{u} + (\nabla \bsf{u})^{\sf{T}})$. 
+Derive Navier's equation of linear elasticity from the balance of linear momentum. Navier's equation is
+$$
+  \mu \Delta \bsf{u} + (\lambda + \mu) \nabla (\nabla \cdot \bsf{u}) + \rho \bsf{b} = \rho \dfrac{\partial^{2} \bsf{u}}{\partial t^{2}}
+$$
